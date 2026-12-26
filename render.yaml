@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: clinic-metrics
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: SESSION_SECRET
+        generateValue: true
+      # Render pide estos dos valores al crear el servicio.
+      - key: ADMIN_CORREO
+        sync: false
+      - key: ADMIN_CLAVE
+        sync: false
+      # El plan gratuito no tiene disco: los usuarios creados se pierden al reiniciar.
+      # Con un plan de pago, agrega un disco y define DATOS_DIR con su ruta.
