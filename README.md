@@ -14,7 +14,7 @@ Entra con **Entrar como visitante**, sin contraseña. La primera carga puede tar
 
 </div>
 
-![Resumen: indicadores con su meta, tendencia y comparación con el año anterior](docs/resumen.png)
+![Resumen: indicadores con su meta, tendencia y comparación con el año anterior](docs/resumen.jpg)
 
 ## El problema
 
@@ -36,9 +36,9 @@ ClinicMetrics reúne ese seguimiento en un solo lugar: desde el indicador de tod
 
 | Accesos | Historia de un paciente |
 |---|---|
-| ![Vista de accesos con composición, motivos de catéter y maduración](docs/accesos.png) | ![Línea de tiempo con los accesos de un paciente](docs/historia.png) |
+| ![Vista de accesos con composición, motivos de catéter y maduración](docs/accesos.jpg) | ![Línea de tiempo con los accesos de un paciente](docs/historia.jpg) |
 | **Entrada** | **Modo oscuro** |
-| ![Pantalla de entrada](docs/entrada.png) | ![Resumen en modo oscuro](docs/oscuro.png) |
+| ![Pantalla de entrada](docs/entrada.jpg) | ![Resumen en modo oscuro](docs/oscuro.jpg) |
 
 ## Funciones
 
