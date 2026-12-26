@@ -46,7 +46,7 @@ export function Presentacion({ alCerrar }: { alCerrar: () => void }) {
   return (
     <dialog ref={caja} onKeyDown={tecla} onCancel={(e) => { e.preventDefault(); alCerrar() }} aria-label={t('presentar')}
       className="sobre-campo isolate m-0 h-dvh max-h-none w-screen max-w-none bg-campo text-white open:flex open:flex-col">
-      <Fondo className="text-white/10" />
+      <Fondo />
       <div className="grid min-h-0 grow place-items-center overflow-auto p-4">
         <div key={n} className="text-texto" style={{ width: BASE.ancho, zoom }}><Fijo>{tarjeta(DIAPOSITIVAS[n])}</Fijo></div>
       </div>

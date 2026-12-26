@@ -35,9 +35,9 @@ export function Marco({ alSalir }: { alSalir: () => void }) {
 
   return (
     <div className="isolate min-h-dvh lg:grid lg:grid-cols-[14rem_minmax(0,1fr)]">
-      <Fondo fijo className="text-azul/15" />
+      <Fondo fijo />
       <aside className="sobre-campo relative isolate bg-campo text-white lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:p-3">
-        <Fondo className="text-white/10" />
+        <Fondo />
         <div className="flex items-center gap-3 px-4 pt-4 text-lg leading-tight font-bold lg:px-3 lg:pt-3 lg:pb-8"><Marca /><span>{t('marca')}<br /><span className="text-sm font-normal">{t('lema')}</span></span></div>
         <nav aria-label={t('navegacion')} className="flex gap-1 overflow-x-auto px-1 py-2 lg:flex-col lg:p-0">
           {vistas.map((v) => (

@@ -70,10 +70,24 @@
 
 .recharts-wrapper *:focus { outline: none; }
 
-/* El recorrido es igual a PASO en Fondo.tsx: así la repetición no se nota. */
-.vaso { animation: fluir linear infinite; will-change: transform; }
-@keyframes fluir { to { transform: translateX(-1600px); } }
-@media print { .vaso { display: none; } }
+/* Cada luz es un degradado sin filtros y solo se mueve con transform: el navegador no la vuelve a pintar.
+   Las medidas son relativas al contenedor, para que sirva igual en la barra lateral y a pantalla completa. */
+.fondo { container-type: size; --luz-1: var(--azul); --luz-2: var(--verde); --luz-3: #6fb7ff; --fuerza: 0.2; }
+.sobre-campo > .fondo { --luz-1: #8ea6ff; --luz-2: #27c4c9; --luz-3: #a48bff; --fuerza: 0.3; }
+.fondo i {
+  position: absolute; width: 90cqmax; height: 90cqmax; margin: -45cqmax; border-radius: 50%; opacity: var(--fuerza);
+  background: radial-gradient(closest-side, var(--luz), color-mix(in srgb, var(--luz) 55%, transparent) 35%, color-mix(in srgb, var(--luz) 15%, transparent) 70%, transparent);
+  animation: vagar 38s ease-in-out infinite; will-change: transform;
+}
+.fondo i:nth-child(1) { --luz: var(--luz-1); top: 10%; left: 15%; }
+.fondo i:nth-child(2) { --luz: var(--luz-2); top: 90%; left: 45%; animation-duration: 46s; animation-delay: -17s; }
+.fondo i:nth-child(3) { --luz: var(--luz-3); top: 30%; left: 90%; animation-duration: 54s; animation-delay: -31s; }
+@keyframes vagar {
+  25% { transform: translate(28cqw, 18cqh); }
+  50% { transform: translate(6cqw, 42cqh) scale(1.15); }
+  75% { transform: translate(-26cqw, 14cqh); }
+}
+@media print { .fondo { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

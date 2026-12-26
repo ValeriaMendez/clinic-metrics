@@ -30,7 +30,7 @@ export function Entrada({ alEntrar }: { alEntrar: (s: Sesion) => void }) {
 
   return (
     <main className="sobre-campo relative isolate flex min-h-dvh flex-col bg-campo text-white">
-      <Fondo className="text-white/10" />
+      <Fondo />
       <div className="flex items-center justify-between p-5 lg:px-12 lg:pt-8">
         <span className="flex items-center gap-3 text-lg leading-tight font-bold"><Marca />{t('marca')}</span>
         <button type="button" onClick={cambiar} lang={idioma === 'es' ? 'en' : 'es'} className="h-11 rounded-md px-3 font-semibold hover:bg-campo2">{t('idioma')}</button>
