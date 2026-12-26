@@ -2,7 +2,7 @@
   "name": "clinic-metrics",
   "version": "0.1.0",
   "private": true,
-  "description": "Dashboard de accesos vasculares en hemodiálisis, con pacientes ficticios",
+  "description": "BI y analítica de accesos vasculares para una red de clínicas de hemodiálisis",
   "type": "module",
   "engines": {
     "node": ">=22.18"

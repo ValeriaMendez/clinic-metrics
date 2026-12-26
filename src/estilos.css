@@ -70,6 +70,11 @@
 
 .recharts-wrapper *:focus { outline: none; }
 
+/* El recorrido es igual a PASO en Fondo.tsx: así la repetición no se nota. */
+.vaso { animation: fluir linear infinite; will-change: transform; }
+@keyframes fluir { to { transform: translateX(-1600px); } }
+@media print { .vaso { display: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

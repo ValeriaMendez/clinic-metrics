@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Demo, Sesion } from '../shared/dominio.ts'
 import { api, ErrorApi, ESTATICO } from './api.ts'
+import { Fondo } from './componentes/Fondo.tsx'
 import { Marca } from './componentes/Marca.tsx'
 import { useIdioma, type Clave } from './i18n.tsx'
 
@@ -28,7 +29,8 @@ export function Entrada({ alEntrar }: { alEntrar: (s: Sesion) => void }) {
   const campo = 'h-12 min-w-0 grow basis-52 rounded-md bg-white px-4 text-[#14172a]'
 
   return (
-    <main className="sobre-campo flex min-h-dvh flex-col bg-campo text-white">
+    <main className="sobre-campo relative isolate flex min-h-dvh flex-col bg-campo text-white">
+      <Fondo className="text-white/10" />
       <div className="flex items-center justify-between p-5 lg:px-12 lg:pt-8">
         <span className="flex items-center gap-3 text-lg leading-tight font-bold"><Marca />{t('marca')}</span>
         <button type="button" onClick={cambiar} lang={idioma === 'es' ? 'en' : 'es'} className="h-11 rounded-md px-3 font-semibold hover:bg-campo2">{t('idioma')}</button>
