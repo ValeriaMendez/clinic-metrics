@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --plano: #eef0f5;
+  --superficie: #ffffff;
+  --texto: #14172a;
+  --texto-2: #535870;
+  --linea: #dfe2eb;
+  --campo: #2743c4;
+  --campo-suave: #3a56d6;
+  --azul: #2f55e0;
+  --naranja: #f26a1b;
+  --verde: #00a58a;
+  --gris-serie: #a3a8ba;
+  --bien: #006c4f;
+  --mal: #b03e00;
+  --a1: #e6ebfd; --a2: #c2cffb; --a3: #96acf6; --a4: #4a6ae4; --a5: #2f50cf; --a6: #1d3aa3;
+  --n1: #fdeadd; --n2: #facdae; --n3: #f5a573; --n4: #c4540f; --n5: #a5430a; --n6: #7d3206;
+  --rampa-baja: #14172a;
+  --rampa-alta: #ffffff;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --plano: #131418;
+  --superficie: #1e1f24;
+  --texto: #f0f1f5;
+  --texto-2: #a9adbb;
+  --linea: #34363f;
+  --campo: #1c2f8a;
+  --campo-suave: #2b41a6;
+  --azul: #6f8cff;
+  --naranja: #ec6a24;
+  --verde: #00a888;
+  --gris-serie: #767b8c;
+  --bien: #4fd0ae;
+  --mal: #ff9a5c;
+  --a1: #272b3d; --a2: #2e3a66; --a3: #3a4f99; --a4: #7d97fa; --a5: #a1b4fb; --a6: #cbd6fd;
+  --n1: #35281f; --n2: #5a3820; --n3: #854a22; --n4: #ea8a4a; --n5: #f4aa78; --n6: #fcd3b5;
+  --rampa-baja: #f0f1f5;
+  --rampa-alta: #11131b;
+}
+
+@theme inline {
+  --font-sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --color-plano: var(--plano);
+  --color-superficie: var(--superficie);
+  --color-texto: var(--texto);
+  --color-texto2: var(--texto-2);
+  --color-linea: var(--linea);
+  --color-campo: var(--campo);
+  --color-campo2: var(--campo-suave);
+  --color-azul: var(--azul);
+  --color-naranja: var(--naranja);
+  --color-verde: var(--verde);
+  --color-gris: var(--gris-serie);
+  --color-bien: var(--bien);
+  --color-mal: var(--mal);
+}
+
+@layer base {
+  body { @apply bg-plano text-texto font-sans text-base antialiased; }
+  button, [role='button'], select { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+  .sobre-campo :focus-visible { outline-color: #fff; }
+}
+
+.recharts-wrapper *:focus { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-estatico
+.env
+.env.*
+!.env.example
+datos
