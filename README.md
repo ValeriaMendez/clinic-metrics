@@ -1,5 +1,9 @@
 # ClinicMetrics: accesos vasculares en hemodiálisis
 
+**Ver el dashboard: https://clinic-metrics.onrender.com**
+
+Puedes entrar como visitante, sin contraseña. Usa el plan gratuito de Render, así que la primera carga puede tardar alrededor de un minuto.
+
 Dashboard para seguir las fístulas, los injertos y los catéteres de una red de hemodiálisis **inventada**, con pacientes **ficticios**. Es un proyecto personal de portafolio y no sirve para tomar decisiones clínicas.
 
 ## Qué se puede hacer
